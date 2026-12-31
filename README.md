@@ -166,3 +166,7 @@ flutter test
 
 - Built-in exercise form GIF URLs reference [`hasaneyldrm/exercises-dataset`](https://github.com/hasaneyldrm/exercises-dataset) (media © Gym visual — review licensing before any public store release). Custom exercises and `Rowing Machine` support local gallery uploads or custom URLs.
 - All user data, photos, and notes remain on device unless explicitly exported or sent to the configured Gemini API endpoint.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
