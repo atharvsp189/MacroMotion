@@ -6,23 +6,62 @@ A local-first Android app for tracking nutrition, hydration, voice-logged workou
 
 ---
 
-## Screenshots
+## Highlights
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/today.jpg" width="220" alt="Today dashboard" /><br /><sub>Today</sub></td>
-    <td align="center"><img src="screenshots/food.jpg" width="220" alt="Food log" /><br /><sub>Food</sub></td>
-    <td align="center"><img src="screenshots/food-photo.jpg" width="220" alt="Meal photo estimate" /><br /><sub>Photo estimate</sub></td>
+    <td align="center" valign="top" width="50%">
+      <img src="screenshots/workout-voice.jpg" width="220" alt="Voice workout logging" /><br />
+      <strong>Voice Workout Logging</strong><br />
+      <sub>Speak your session naturally. Transcribes and parses strength &amp; cardio into sets, reps, weight, duration, calories, and rating.</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="screenshots/food-photo.jpg" width="220" alt="Food scan from photo" /><br />
+      <strong>Food Scan from Photo</strong><br />
+      <sub>Snap or pick a meal photo (with optional notes) to estimate calories and macros, edit any item, and save.</sub>
+    </td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/workouts.jpg" width="220" alt="Workout history" /><br /><sub>Workouts</sub></td>
-    <td align="center"><img src="screenshots/workout-voice.jpg" width="220" alt="Voice workout logger" /><br /><sub>Voice log</sub></td>
-    <td align="center"><img src="screenshots/exercise-guide.jpg" width="220" alt="Exercise form guide" /><br /><sub>Form guide</sub></td>
+    <td align="center" valign="top" width="50%">
+      <img src="screenshots/body.jpg" width="220" alt="Body composition OCR" /><br />
+      <strong>Body Comp OCR</strong><br />
+      <sub>Scan an InBody or lab report photo to auto-fill weight, body fat %, muscle mass, visceral fat, BMR, and water %.</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="screenshots/coach.jpg" width="220" alt="AI Coach" /><br />
+      <strong>AI Coach</strong><br />
+      <sub>Ask questions grounded in your live goals, today’s macros, body measurements, and recent workouts. Save notes with one tap.</sub>
+    </td>
   </tr>
+</table>
+
+## No Subscription — Bring Your Own Key
+
+<table>
   <tr>
-    <td align="center"><img src="screenshots/body.jpg" width="220" alt="Body measurements" /><br /><sub>Body</sub></td>
-    <td align="center"><img src="screenshots/coach.jpg" width="220" alt="Coach chat" /><br /><sub>Coach</sub></td>
-    <td align="center"><img src="screenshots/settings.jpg" width="220" alt="Settings and backup" /><br /><sub>Settings</sub></td>
+    <td width="240" align="center">
+      <img src="screenshots/api-key.jpg" width="220" alt="Gemini API key settings" />
+    </td>
+    <td>
+      <ul>
+        <li><strong>No subscription, no account, no backend.</strong></li>
+        <li>Just add your own Gemini API key in <strong>Settings → Gemini &amp; speech</strong>.</li>
+        <li>Your key is <strong>stored encrypted locally on device</strong> (<code>flutter_secure_storage</code>) and never sent anywhere except Gemini.</li>
+        <li>Manual logging, history, charts, and backups work completely offline with no key required.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## More Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/today.jpg" width="175" alt="Today dashboard" /><br /><sub>Today</sub></td>
+    <td align="center"><img src="screenshots/food.jpg" width="175" alt="Food log" /><br /><sub>Food</sub></td>
+    <td align="center"><img src="screenshots/workouts.jpg" width="175" alt="Workout history" /><br /><sub>Workouts</sub></td>
+    <td align="center"><img src="screenshots/exercise-guide.jpg" width="175" alt="Exercise form guide" /><br /><sub>Form guide</sub></td>
+    <td align="center"><img src="screenshots/settings.jpg" width="175" alt="Settings and backup" /><br /><sub>Settings</sub></td>
   </tr>
 </table>
 
@@ -122,15 +161,6 @@ Default models, temperature, timeout, and audio settings are defined in [`lib/co
 flutter analyze --no-fatal-infos
 flutter test
 ```
-
-## Documentation
-
-- [Design Notes & System](docs/design_notes.md)
-- [Functional & UI Specifications](docs/specs.md)
-- [Database Schema](docs/database_schema.md)
-- [Gemini Prompts & JSON Schemas](docs/gemini_prompts.md)
-- [Implementation Plan](docs/implementation_plan.md)
-- [Decision Log](docs/decision_log.md)
 
 ## Attribution & Notes
 
