@@ -1,8 +1,9 @@
-# MacroMotion
-
-A local-first Android app for tracking nutrition, hydration, voice-logged workouts, body composition, and daily progress. Built with Flutter, Drift (SQLite), and optional bring-your-own-key Gemini integration for meal estimation, voice workout parsing, InBody OCR, and coaching.
-
-`Package: macromotion` · `Android ID: com.macromotion.app` · `Platform: Android (Flutter)`
+<div align="center">
+  <img src="screenshots/logo.png" width="96" alt="MacroMotion logo" />
+  <h1>MacroMotion</h1>
+  <p>A local-first Android app for tracking nutrition, hydration, voice-logged workouts, body composition, and daily progress.</p>
+  <p><sub><code>macromotion</code> · <code>com.macromotion.app</code> · Android (Flutter + Drift + Gemini BYOK)</sub></p>
+</div>
 
 ---
 
